@@ -29,11 +29,11 @@
 #include <cmath>
 #include <filesystem>
 
-using namespace cutefish;
-using namespace cutefish::ui;
-using cutefish::i18n::format;
-using cutefish::i18n::tr;
-using cutefish::i18n::trNoop;
+using namespace dot;
+using namespace dot::ui;
+using dot::i18n::format;
+using dot::i18n::tr;
+using dot::i18n::trNoop;
 
 namespace
 {

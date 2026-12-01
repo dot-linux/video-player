@@ -27,8 +27,8 @@
 #include <filesystem>
 #include <functional>
 
-namespace base = cutefish::base;
-namespace ui = cutefish::ui;
+namespace base = dot::base;
+namespace ui = dot::ui;
 namespace fs = std::filesystem;
 using namespace std::chrono_literals;
 

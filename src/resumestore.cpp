@@ -10,7 +10,7 @@
 #include <algorithm>
 #include <chrono>
 
-using namespace cutefish;
+using namespace dot;
 namespace strings = base::strings;
 
 static constexpr const char* kGroup = "Resume";

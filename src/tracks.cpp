@@ -7,9 +7,9 @@
 #include "base/i18n.h"
 #include "base/strings.h"
 
-using namespace cutefish;
-using cutefish::i18n::format;
-using cutefish::i18n::tr;
+using namespace dot;
+using dot::i18n::format;
+using dot::i18n::tr;
 
 namespace tracks
 {

@@ -14,7 +14,7 @@
 
 #include <cmath>
 
-using namespace cutefish::ui;
+using namespace dot::ui;
 using namespace std::chrono_literals;
 
 namespace views

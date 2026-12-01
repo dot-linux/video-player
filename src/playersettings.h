@@ -59,17 +59,17 @@ public:
     void removeRecentFile(const std::string& url);
     void clearRecentFiles();
 
-    cutefish::base::Signal<> volumeChanged;
-    cutefish::base::Signal<> mutedChanged;
-    cutefish::base::Signal<> resumePlaybackChanged;
-    cutefish::base::Signal<> repeatModeChanged;
-    cutefish::base::Signal<> subtitleScaleChanged;
-    cutefish::base::Signal<> folderPlaylistChanged;
-    cutefish::base::Signal<> audioLanguageChanged;
-    cutefish::base::Signal<> subtitleLanguageChanged;
-    cutefish::base::Signal<> screenshotFolderChanged;
-    cutefish::base::Signal<> lastFolderChanged;
-    cutefish::base::Signal<> recentFilesChanged;
+    dot::base::Signal<> volumeChanged;
+    dot::base::Signal<> mutedChanged;
+    dot::base::Signal<> resumePlaybackChanged;
+    dot::base::Signal<> repeatModeChanged;
+    dot::base::Signal<> subtitleScaleChanged;
+    dot::base::Signal<> folderPlaylistChanged;
+    dot::base::Signal<> audioLanguageChanged;
+    dot::base::Signal<> subtitleLanguageChanged;
+    dot::base::Signal<> screenshotFolderChanged;
+    dot::base::Signal<> lastFolderChanged;
+    dot::base::Signal<> recentFilesChanged;
 
 private:
     template<typename T>
